@@ -114,7 +114,7 @@ def one_run(i):
             
             nc = nc.rename({var: var_dict[var]})
             
-            if var == 'sfcWind':
+            if var == 'U10':
                 nc = wind_model_func._wind_scale(nc, 100, alpha_mask['mask'], 10)
             
             nc = nc.assign_coords(time=new_time)  # Ensure time coordinates are aligned
@@ -152,7 +152,7 @@ def one_run(i):
             
             nc = nc.rename({var: var_dict[var]})
             
-            if var == 'sfcWind':
+            if var == 'U10':
                 nc = wind_model_func._wind_scale(nc, 100, alpha_mask['mask'], 10)
             
             nc = nc.assign_coords(time=new_time_future)  # Ensure time coordinates are aligned
