@@ -6,8 +6,8 @@ Summary:
 
 Periods of extremely low renewable energy production and high energy demand are critical for grid stability in energy systems that depend increasingly on renewable energy sources. 
 However, rare but plausible extreme occurrences in intensity or persistence of so-called variable renewable energy shortages (VRES) may exceed the range of events that occurred in the historical record.
-Here, we apply a simple energy model over Germany to 3760 years of climate data from different Earth System Models (ESMs) under current climate and with +2~°C global warming conditions.
-The most extreme physically plausible VRES derived from ESM data are up to 7.14~\% (1-day events), 8.81~\% (7-day), and 11.63~\% (14-day) more severe than those observed in the same climate period.
+Here, we apply a simple energy model over Germany to 3760 years of climate data from different Earth System Models (ESMs) under current climate and with +2 °C global warming conditions.
+The most extreme physically plausible VRES derived from ESM data are up to 7.14 \% (1-day events), 8.81 \% (7-day), and 11.63 \% (14-day) more severe than those observed in the same climate period.
 The energy production only changes marginally under warming conditions, while the demand is decreasing due to higher winter temperatures. This reduces VRES event numbers on average. Importantly, however, the magnitude of potential worst-case extreme events remains similar in future simulations.
 
 Link to the [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346411)
