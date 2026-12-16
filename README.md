@@ -1,40 +1,16 @@
-# VRES paper
+# README
 
 This is the repository for the paper "Meteorological drivers of extreme renewable energy shortage events in Germany and their sensitivity under climate change"
 
-Abstract:
+Summary:
 
-The pursuit of a climate-neutral future accelerates the expansion of renewable energy
-sources such as wind and solar power. A key challenge for these technologies is their
-sensitivity to weather variability. Periods of extremely low renewable energy production
-coinciding with high demand, so-called variable renewable energy shortages (VRES), are
-especially critical for grid stability. VRES are commonly studied with observational data,
-which only represent one possible realisation of internal climate variability and are
-therefore not sufficient to adequately study extreme VRES. Additionally, the effect of
-non-stationarity under climate change on VRES is only starting to be investigated and is
-not yet fully understood. In this study, we evaluate a simple energy model for Germany
-using ERA5 reanalysis data and apply it to 3840 years of climate data from different
-Earth System Models (ESMs) under current climate and in a climate with +2 K global
-warming. We analyse the model outputs with regard to seasonality, event magnitude,
-duration, composition, and large-scale weather regimes. We find that VRES events exhibit
-a pronounced seasonality, with both occurrence and magnitude peaking in mid-winter. We
-identify variability in wind speed over Germany as the main driver of these events, while
-fluctuations in incoming solar radiation contribute only marginally during the winter
-months. The most extreme physically plausible VRES derived from ESM data are up to
-6.11 % (1-day events), 8.83 % (7-day events), and 10.44 % (14-day events) more severe
-than those observed in the same climate period. The energy production only changes
-marginally under warming conditions, while the demand is decreasing due to higher winter
-temperatures. This results in decreasing VRES event numbers while the magnitude of
-potential worst-case events remains extreme. In addition, a bottom-up weather pattern
-clustering analysis identifies different blocked circulation regimes as a dominant driver in
-the formation of VRES over Germany. Among the weather patterns leading to VRES
-events, two blocking patterns are particularly relevant for longer-lasting VRES events due
-to their particularly cold temperatures over Germany. These results provide energy system
-planners with robust worst-case benchmarks for VRES severity under current and future
-warming and contribute to a deeper understanding of the climatic drivers behind periods
-of renewable energy shortfall.
+Periods of extremely low renewable energy production and high energy demand are critical for grid stability in energy systems that depend increasingly on renewable energy sources. 
+However, rare but plausible extreme occurrences in intensity or persistence of so-called variable renewable energy shortages (VRES) may exceed the range of events that occurred in the historical record.
+Here, we apply a simple energy model over Germany to 3760 years of climate data from different Earth System Models (ESMs) under current climate and with +2~°C global warming conditions.
+The most extreme physically plausible VRES derived from ESM data are up to 7.14~\% (1-day events), 8.81~\% (7-day), and 11.63~\% (14-day) more severe than those observed in the same climate period.
+The energy production only changes marginally under warming conditions, while the demand is decreasing due to higher winter temperatures. This reduces VRES event numbers on average. Importantly, however, the magnitude of potential worst-case extreme events remains similar in future simulations.
 
-Link to the paper: will be posted here
+Link to the [preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7346411)
 
 ## Info
 
@@ -50,7 +26,7 @@ Link to the paper: will be posted here
     - Global temperature data is available publicly from Berkeley Earth https://berkeleyearth.org/data/; GISTEMP https://data.giss.nasa.gov/gistemp/; Hadcrut https://www.metoffice.gov.uk/hadobs/
 
 1. Calculate warming periods for the ESMs (01_Annual_Temperatures)
-2. Preprocess and analyse variables (02_Var_Preprocessing_and_analysis)
+2. Preprocess, bias-correct and analyse variables (02_Var_Preprocessing_and_analysis)
 3. Prepare simple energy model (preprocess capacity data etc.) (03_SEM_Preparation)
 4. Calibrate the SEM and run it for different datasets (04_SEM_application)
 5. Combine the different results for analysis (05_Post_processing)
@@ -62,7 +38,7 @@ Link to the paper: will be posted here
 
 ## Authors:
 
-Onno Nennecke, Dr. Peter Pfleiderer and Jun.-Prof. Dr. Sebastian Sippel  
+Onno Nennecke, Dr. Peter Pfleiderer and Prof. Dr. Sebastian Sippel  
 Institute for Meteorology
 Faculty of Physics and Earth System Sciences  
 Leipzig University
